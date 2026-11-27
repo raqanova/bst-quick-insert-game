@@ -1,0 +1,15 @@
+# Хөрвүүлсэн файлууд
+*.exe
+*.o
+*.obj
+*.out
+game
+test_bst
+
+# Засварлагчийн тохиргоо
+.vscode/
+.idea/
+
+# Системийн файлууд
+.DS_Store
+Thumbs.db
